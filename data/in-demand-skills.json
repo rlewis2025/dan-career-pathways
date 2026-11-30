@@ -1,0 +1,106 @@
+{
+  "program": "dan",
+  "programName": "Decision Analytics",
+  "source": "MRE Entry-Level Roles & Skills Intelligence (27 October 2026)",
+  "sourceURL": "https://docs.google.com/document/d/1lJOsqR8vA87h49KnvtLWwyQbdhiqRd_2/edit",
+  "planAnchor": "job-search-plan",
+  "planSelect": "danPlanTarget",
+  "roles": [
+    {
+      "id": "dan-1",
+      "title": "Data / BI / AI Analytics Intern",
+      "codes": "[J25]",
+      "hard": "SQL; Python; Excel; data cleaning; visualization; basic AI/automation.",
+      "soft": "Problem framing; business storytelling; curiosity.",
+      "evidence": "Take raw data to documented Power BI dashboard with QA checks and executive conclusion.",
+      "eligibility": "Inmar 2027 scope varies by placement; relevant course and project work can demonstrate tools.",
+      "stage": "internship",
+      "builderKey": "analytics",
+      "planValue": "path-analytics"
+    },
+    {
+      "id": "dan-2",
+      "title": "Product Analytics Intern",
+      "codes": "[J26]",
+      "hard": "SQL or Python/R; product metrics; experiments; Tableau/Power BI.",
+      "soft": "User empathy; hypothesis testing; communication.",
+      "evidence": "Explain activation/retention funnel and propose A/B test with success metric.",
+      "eligibility": "nCino 2027 sample welcomes coursework/personal project demonstration; check exact degree dates.",
+      "stage": "internship",
+      "builderKey": "tech",
+      "planValue": "path-tech"
+    },
+    {
+      "id": "dan-3",
+      "title": "Systems / Business Analyst Intern",
+      "codes": "[J27]",
+      "hard": "SQL basics; requirements; user stories; process diagrams; UAT.",
+      "soft": "Facilitation; precision; translation across technical/business teams.",
+      "evidence": "Show user story, acceptance criteria and workflow change validated with stakeholders.",
+      "eligibility": "Fidelity sample rewards analysis/project exposure; not a software engineering role.",
+      "stage": "internship",
+      "builderKey": "tech",
+      "planValue": "path-tech"
+    },
+    {
+      "id": "dan-4",
+      "title": "Quantitative Risk / Data Analyst Intern",
+      "codes": "[J28]",
+      "hard": "SQL/Python/R; statistical techniques; risk models; Tableau/BI.",
+      "soft": "Intellectual curiosity; quantitative explanations.",
+      "evidence": "Walk through credit-loss model, holdout test and model-risk warning.",
+      "eligibility": "BofA quant sample favors strong quantitative training; some variants are more mathematically selective.",
+      "stage": "internship",
+      "builderKey": "finance",
+      "planValue": "path-finance"
+    },
+    {
+      "id": "dan-5",
+      "title": "Data Analyst Associate / BI Analyst",
+      "codes": "[J29]",
+      "hard": "SQL; Excel; applied statistics; data storytelling; BI; A/B analysis.",
+      "soft": "Structured reasoning; recommendation quality; teamwork.",
+      "evidence": "Demonstrate data transformation and an insight tied to a customer/business KPI.",
+      "eligibility": "Capital One 2027 analyst program has specific start cohorts and work-arrangement eligibility.",
+      "stage": "full-time",
+      "builderKey": "analytics",
+      "planValue": "path-analytics"
+    },
+    {
+      "id": "dan-6",
+      "title": "Business Analyst / Decision Analyst",
+      "codes": "[J30]",
+      "hard": "Market sizing; Excel/SQL; experiment design; driver decomposition.",
+      "soft": "Case interviewing; persuasive narration; stakeholder empathy.",
+      "evidence": "Case a profitability decline and synthesize a decision tree on one page.",
+      "eligibility": "Capital One 2027 BA program has cohort/start-window limits and structured interview process.",
+      "stage": "full-time",
+      "builderKey": "consulting",
+      "planValue": "path-consulting"
+    },
+    {
+      "id": "dan-7",
+      "title": "Data Analytics Rotational Analyst",
+      "codes": "[J31]",
+      "hard": "SQL/SAS; one BI tool; Python or comparable scripting; MS Office.",
+      "soft": "Adaptability; initiative; multitasking.",
+      "evidence": "Submit SQL query, dashboard and 60-second nontechnical story.",
+      "eligibility": "LPL 2027 sample lists bachelor window, GPA >=3.3, Fort Mill location and authorization restrictions.",
+      "stage": "full-time",
+      "builderKey": "analytics",
+      "planValue": "path-analytics"
+    },
+    {
+      "id": "dan-8",
+      "title": "Data & AI / Applied Analytics Analyst",
+      "codes": "[J32]",
+      "hard": "Python/SQL; ML basics; data governance; cloud/LLM tools; KPI evaluation.",
+      "soft": "Responsible judgment; experimentation; collaboration.",
+      "evidence": "Show reproducible model baseline, error/ethics review and value estimate.",
+      "eligibility": "JPMorganChase 2027 sample accepts related bachelor or master; no prior work required, but quantitative competence matters.",
+      "stage": "full-time",
+      "builderKey": "analytics",
+      "planValue": "path-analytics"
+    }
+  ]
+}
